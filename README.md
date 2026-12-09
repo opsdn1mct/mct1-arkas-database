@@ -102,12 +102,18 @@ Never read a barang's rekening off a raw row of that file.
 
 ## Known limits / anomalies
 
-- **Printer rekening missing from the master.** `5.2.02.02.0003` (used for a
-  Printer Epson L5190, kegiatan `05.09.04`) does not exist in
-  `master_rekening_belanja` at all — the whole `5.2.02.02.*` family is absent,
-  and no printer-hardware barang exists in the barang master either (the 58
-  printer/Epson entries are all ink/ribbon under `5.1.02.01.01.0029`). No
-  master row was invented for it.
+- **Printer hardware: the master DOES link it — just not to the old code.**
+  The old code `5.2.02.02.0003` (used for a Printer Epson L5190, kegiatan
+  `05.09.04`) does not exist in `master_rekening_belanja` at all — the whole
+  `5.2.02.02.*` family is absent. But the barang master links 13
+  printer-hardware entries (Epson L5290, L3550, L6580, L6290, generic
+  "Printer") to **`5.2.02.10.02.0003`** (Belanja Modal Peralatan Personal
+  Computer), e.g. L5290 ceiling Rp5.919.000, L3550 Rp4.800.000, L6580
+  Rp20.000.000. (Correction 9 Dec 2026: an earlier version of this file
+  wrongly said no printer-hardware barang exists. The 25 ink/ribbon entries
+  sit under `5.1.02.01.01.0029`; printer maintenance sits under
+  `5.1.02.03.02.0117` / `0405`, ceiling Rp690.000.) No master row was invented
+  for any of this.
 - **3 barang link to a rekening missing from the master:**
   `5.1.02.02.01.0090` (ANBK/TKA honor items: Honor Pengawas Ujian, Operator
   TIM Proktor, Operator TIM Teknis; ceilings 150.000 / 200.000 / 200.000).

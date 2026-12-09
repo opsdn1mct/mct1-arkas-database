@@ -75,13 +75,18 @@ check the ARKAS picker and, if it is absent there too, confirm with Dinas.
   literally names it: "Pembelian Bahan Habis Pakai … (termasuk ATK, Tinta
   Printer, …)". So: **kegiatan `06.05.08` + rekening `5.1.02.01.01.0029`**.
 - **Printer hardware (e.g. Epson L5190, Rp5.200.000):** the kegiatan exists —
-  `05.09.04` "Pengadaan Printer, Printer+Scanner, dan Scanner". But the
-  rekening used for it, `5.2.02.02.0003`, **does not exist in
-  `master_rekening_belanja` at all** (the whole `5.2.02.02.*` family is
-  absent), and no printer-hardware barang exists in the master either. The
-  dataset tells you something is missing instead of giving you a wrong code.
-  Check the ARKAS picker; if it is absent there too, confirm with Dinas
-  before entering it.
+  `05.09.04` "Pengadaan Printer, Printer+Scanner, dan Scanner" — and so does
+  the right rekening. The master links 13 printer-hardware barang (Epson
+  L5290, L3550, L6580, L6290, generic "Printer") to **`5.2.02.10.02.0003`**
+  (Belanja Modal Peralatan Personal Computer): a printer is a
+  personal-computer peripheral, so it is modal there. So: **kegiatan
+  `05.09.04` + rekening `5.2.02.10.02.0003`**. Two caveats: the L5190 model
+  itself is not listed by name (closest are L5290, ceiling Rp5.919.000;
+  L3550, Rp4.800.000; L6580, Rp20.000.000), and the old code `5.2.02.02.0003`
+  **does not exist in the master at all** (the whole `5.2.02.02.*` family is
+  absent). (Correction 9 Dec 2026: this guide first said no printer-hardware
+  barang exists — wrong; the search tool caught it. If you used the old code,
+  correct it to `5.2.02.10.02.0003`.)
 
 ### Papan Catur — the dropdown offers the wrong code
 
