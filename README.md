@@ -7,9 +7,18 @@ school's ARKAS 4 master database export (snapshot 9 Dec 2026).
 Kegiatan → Rekening mapping, no amounts from the school budget, no BKU/BPU
 data. See "Why there is no Kegiatan → Rekening mapping" below.
 
+**Choosing codes? Start with `GUIDE.md` + `examples.json`.** The dataset
+alone verifies codes; the guide teaches how to choose them, with 13 worked
+cases (printer, catur, lemari, kipas, ESPS, CCTV, upah tukang, and the
+routine ones).
+
 ## Files
 
 - `arkas-master.json` (2.3 MB) — the whole dataset, one JSON object.
+- `GUIDE.md` — how to choose Kegiatan and Rekening Belanja for a purchase:
+  the three-question method, the threshold test, and worked cases.
+- `examples.json` — the same 13 worked cases, machine-readable (for people
+  and for AI), each with its reasoning and what is still open.
 - `README.md` — this file.
 
 ## Source
@@ -127,9 +136,8 @@ Never read a barang's rekening off a raw row of that file.
 - **Snapshot, not live data.** Re-export from ARKAS and rebuild if the master
   changes; the counts in `meta` are the check for that.
 
-## Not published yet
+## Published
 
-Local files only. Nothing was uploaded to GitHub or Drive. Publication is
-waiting on the empty public repo `opsdn1mct/mct1-arkas-database` — the
-earlier creation attempt was refused by GitHub (403 on the app connection),
-so Arya creates the empty repo and the two files above are then pushed.
+Public repo [`opsdn1mct/mct1-arkas-database`](https://github.com/opsdn1mct/mct1-arkas-database),
+commit `a5fc2286` (9 Dec 2026): `arkas-master.json` + `README.md`. The guide
+(`GUIDE.md` + `examples.json`) followed as a second commit.
